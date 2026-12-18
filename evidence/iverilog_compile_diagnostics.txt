@@ -1,0 +1,3 @@
+Icarus Verilog compiler warnings for UART RX
+No compiler warning text emitted.
+Local portable launcher workaround used.

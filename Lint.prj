@@ -1,0 +1,4 @@
+# SpyGlass project. Run from the repository root.
+read_file -type verilog rtl/uart_rx.v
+set_option top uart_rx
+current_goal lint/lint_rtl

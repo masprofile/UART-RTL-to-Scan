@@ -1,0 +1,49 @@
+In mode: all_dft...
+  Pre-DFT DRC enabled
+
+Information: Starting test design rule checking. (TEST-222)
+  Loading test protocol
+  ...basic checks...
+  ...basic sequential cell checks...
+  	...checking for scan equivalents...
+  ...checking vector rules...
+  ...checking pre-dft rules...
+
+-----------------------------------------------------------------
+  DRC Report
+
+  Total violations: 0
+
+-----------------------------------------------------------------
+
+
+Test Design rule checking did not find violations
+
+-----------------------------------------------------------------
+  Sequential Cell Report
+
+  0 out of 16 sequential cells have violations
+
+-----------------------------------------------------------------
+
+SEQUENTIAL CELLS WITHOUT VIOLATIONS
+      *  16 cells are valid scan cells
+         core/TX_OUT_reg
+         core/shift_reg[9]
+         core/left_reg[2]
+         core/left_reg[1]
+         core/left_reg[3]
+         core/left_reg[0]
+         core/shift_reg[7]
+         core/shift_reg[6]
+         core/shift_reg[5]
+         core/shift_reg[4]
+         core/shift_reg[3]
+         core/shift_reg[2]
+         core/shift_reg[1]
+         core/shift_reg[0]
+         core/shift_reg[8]
+         core/Busy_reg
+
+Information: Test design rule checking completed. (TEST-123)
+1

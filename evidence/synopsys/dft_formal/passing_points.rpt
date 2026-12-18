@@ -1,0 +1,90 @@
+**************************************************
+Report         : passing_points
+
+Reference      : r:/WORK/UART_TX
+Implementation : i:/WORK/UART_TX
+Version        : L-2016.03-SP1
+Date           : Fri Dec 18 08:40:05 2026
+**************************************************
+
+18 Passing compare points:
+
+  Ref  DFF        r:/WORK/UART_TX/Busy_reg
+  Impl DFF        i:/WORK/UART_TX/core/Busy_reg
+
+  Ref  DFF        r:/WORK/UART_TX/TX_OUT_reg
+  Impl DFF        i:/WORK/UART_TX/core/TX_OUT_reg
+
+  Ref  DFF        r:/WORK/UART_TX/left_reg[0]
+  Impl DFF        i:/WORK/UART_TX/core/left_reg_0_
+
+  Ref  DFF        r:/WORK/UART_TX/left_reg[1]
+  Impl DFF        i:/WORK/UART_TX/core/left_reg_1_
+
+  Ref  DFF        r:/WORK/UART_TX/left_reg[2]
+  Impl DFF        i:/WORK/UART_TX/core/left_reg_2_
+
+  Ref  DFF        r:/WORK/UART_TX/left_reg[3]
+  Impl DFF        i:/WORK/UART_TX/core/left_reg_3_
+
+  Ref  DFF        r:/WORK/UART_TX/shift_reg[0]
+  Impl DFF        i:/WORK/UART_TX/core/shift_reg_0_
+
+  Ref  DFF        r:/WORK/UART_TX/shift_reg[1]
+  Impl DFF        i:/WORK/UART_TX/core/shift_reg_1_
+
+  Ref  DFF        r:/WORK/UART_TX/shift_reg[2]
+  Impl DFF        i:/WORK/UART_TX/core/shift_reg_2_
+
+  Ref  DFF        r:/WORK/UART_TX/shift_reg[3]
+  Impl DFF        i:/WORK/UART_TX/core/shift_reg_3_
+
+  Ref  DFF        r:/WORK/UART_TX/shift_reg[4]
+  Impl DFF        i:/WORK/UART_TX/core/shift_reg_4_
+
+  Ref  DFF        r:/WORK/UART_TX/shift_reg[5]
+  Impl DFF        i:/WORK/UART_TX/core/shift_reg_5_
+
+  Ref  DFF        r:/WORK/UART_TX/shift_reg[6]
+  Impl DFF        i:/WORK/UART_TX/core/shift_reg_6_
+
+  Ref  DFF        r:/WORK/UART_TX/shift_reg[7]
+  Impl DFF        i:/WORK/UART_TX/core/shift_reg_7_
+
+  Ref  DFF        r:/WORK/UART_TX/shift_reg[8]
+  Impl DFF        i:/WORK/UART_TX/core/shift_reg_8_
+
+  Ref  DFF        r:/WORK/UART_TX/shift_reg[9]
+  Impl DFF        i:/WORK/UART_TX/core/shift_reg_9_
+
+  Ref  Port       r:/WORK/UART_TX/Busy
+  Impl Port       i:/WORK/UART_TX/Busy
+
+  Ref  Port       r:/WORK/UART_TX/TX_OUT
+  Impl Port       i:/WORK/UART_TX/TX_OUT
+
+ [BBNet: multiply-driven net
+  BBPin: black-box pin
+  Cut:   cut-point
+  DFF:   non-constant DFF register
+  DFF0:  constant 0 DFF register
+  DFF1:  constant 1 DFF register
+  DFFX:  constant X DFF register
+  DFF0X: constrained 0X DFF register
+  DFF1X: constrained 1X DFF register
+  LAT:   non-constant latch register
+  LAT0:  constant 0 latch register
+  LAT1:  constant 1 latch register
+  LATX:  constant X latch register
+  LAT0X: constrained 0X latch register
+  LAT1X: constrained 1X latch register
+  LATCG: clock-gating latch register
+  TLA:   transparent latch register
+  TLA0X: transparent constrained 0X latch register
+  TLA1X: transparent constrained 1X latch register
+  Loop:  cycle break point
+  Port:  primary (top-level) port
+  Und:   undriven signal cut-point
+  Unk:   unknown signal cut-point]
+
+1

@@ -1,0 +1,669 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 100
+Design : UART_TX
+Version: O-2018.06-SP1
+Date   : Fri Dec 18 08:40:03 2026
+****************************************
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c   Library: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+Wire Load Model Mode: top
+
+  Startpoint: P_DATA[2] (input port clocked by CLK)
+  Endpoint: core/shift_reg_8_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  P_DATA[2] (in)                                          0.03     300.03 r
+  core/P_DATA[2] (UART_TX_core_test_1)                    0.00     300.03 r
+  core/U36/Y (CLKXOR2X2M)                                 0.30     300.33 f
+  core/U35/Y (XOR3XLM)                                    0.26     300.58 f
+  core/U32/Y (XOR3XLM)                                    0.52     301.10 f
+  core/U31/Y (OAI21X2M)                                   0.17     301.27 r
+  core/U30/Y (OAI221X1M)                                  0.14     301.41 f
+  core/shift_reg_8_/D (SDFFRX1M)                          0.00     301.41 f
+  data arrival time                                                301.41
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/shift_reg_8_/CK (SDFFRX1M)                         0.00     999.97 r
+  library setup time                                     -0.45     999.52
+  data required time                                               999.52
+  --------------------------------------------------------------------------
+  data required time                                               999.52
+  data arrival time                                               -301.41
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.11
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/shift_reg_7_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 f
+  DATA_VALID (in)                                         0.02     300.02 f
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 f
+  core/U33/Y (NOR2X2M)                                    0.13     300.15 r
+  core/U21/Y (INVX2M)                                     0.07     300.22 f
+  core/U42/Y (OAI31X1M)                                   0.06     300.29 r
+  core/U41/Y (BUFX2M)                                     0.29     300.57 r
+  core/U29/Y (NOR2X2M)                                    0.17     300.74 f
+  core/U74/Y (AOI222X1M)                                  0.44     301.18 r
+  core/U73/Y (INVX2M)                                     0.06     301.24 f
+  core/shift_reg_7_/D (SDFFRX1M)                          0.00     301.24 f
+  data arrival time                                                301.24
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/shift_reg_7_/CK (SDFFRX1M)                         0.00     999.97 r
+  library setup time                                     -0.44     999.54
+  data required time                                               999.54
+  --------------------------------------------------------------------------
+  data required time                                               999.54
+  data arrival time                                               -301.24
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.30
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/shift_reg_6_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 f
+  DATA_VALID (in)                                         0.02     300.02 f
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 f
+  core/U33/Y (NOR2X2M)                                    0.13     300.15 r
+  core/U21/Y (INVX2M)                                     0.07     300.22 f
+  core/U42/Y (OAI31X1M)                                   0.06     300.29 r
+  core/U41/Y (BUFX2M)                                     0.29     300.57 r
+  core/U29/Y (NOR2X2M)                                    0.17     300.74 f
+  core/U72/Y (AOI222X1M)                                  0.44     301.18 r
+  core/U71/Y (INVX2M)                                     0.06     301.24 f
+  core/shift_reg_6_/D (SDFFRX1M)                          0.00     301.24 f
+  data arrival time                                                301.24
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/shift_reg_6_/CK (SDFFRX1M)                         0.00     999.97 r
+  library setup time                                     -0.44     999.54
+  data required time                                               999.54
+  --------------------------------------------------------------------------
+  data required time                                               999.54
+  data arrival time                                               -301.24
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.30
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/shift_reg_5_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 f
+  DATA_VALID (in)                                         0.02     300.02 f
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 f
+  core/U33/Y (NOR2X2M)                                    0.13     300.15 r
+  core/U21/Y (INVX2M)                                     0.07     300.22 f
+  core/U42/Y (OAI31X1M)                                   0.06     300.29 r
+  core/U41/Y (BUFX2M)                                     0.29     300.57 r
+  core/U29/Y (NOR2X2M)                                    0.17     300.74 f
+  core/U70/Y (AOI222X1M)                                  0.44     301.18 r
+  core/U53/Y (INVX2M)                                     0.06     301.24 f
+  core/shift_reg_5_/D (SDFFRX1M)                          0.00     301.24 f
+  data arrival time                                                301.24
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/shift_reg_5_/CK (SDFFRX1M)                         0.00     999.97 r
+  library setup time                                     -0.44     999.54
+  data required time                                               999.54
+  --------------------------------------------------------------------------
+  data required time                                               999.54
+  data arrival time                                               -301.24
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.30
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/shift_reg_4_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 f
+  DATA_VALID (in)                                         0.02     300.02 f
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 f
+  core/U33/Y (NOR2X2M)                                    0.13     300.15 r
+  core/U21/Y (INVX2M)                                     0.07     300.22 f
+  core/U42/Y (OAI31X1M)                                   0.06     300.29 r
+  core/U41/Y (BUFX2M)                                     0.29     300.57 r
+  core/U29/Y (NOR2X2M)                                    0.17     300.74 f
+  core/U52/Y (AOI222X1M)                                  0.44     301.18 r
+  core/U51/Y (INVX2M)                                     0.06     301.24 f
+  core/shift_reg_4_/D (SDFFRX1M)                          0.00     301.24 f
+  data arrival time                                                301.24
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/shift_reg_4_/CK (SDFFRX1M)                         0.00     999.97 r
+  library setup time                                     -0.44     999.54
+  data required time                                               999.54
+  --------------------------------------------------------------------------
+  data required time                                               999.54
+  data arrival time                                               -301.24
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.30
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/shift_reg_3_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 f
+  DATA_VALID (in)                                         0.02     300.02 f
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 f
+  core/U33/Y (NOR2X2M)                                    0.13     300.15 r
+  core/U21/Y (INVX2M)                                     0.07     300.22 f
+  core/U42/Y (OAI31X1M)                                   0.06     300.29 r
+  core/U41/Y (BUFX2M)                                     0.29     300.57 r
+  core/U29/Y (NOR2X2M)                                    0.17     300.74 f
+  core/U50/Y (AOI222X1M)                                  0.44     301.18 r
+  core/U49/Y (INVX2M)                                     0.06     301.24 f
+  core/shift_reg_3_/D (SDFFRX1M)                          0.00     301.24 f
+  data arrival time                                                301.24
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/shift_reg_3_/CK (SDFFRX1M)                         0.00     999.97 r
+  library setup time                                     -0.44     999.54
+  data required time                                               999.54
+  --------------------------------------------------------------------------
+  data required time                                               999.54
+  data arrival time                                               -301.24
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.30
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/shift_reg_2_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 f
+  DATA_VALID (in)                                         0.02     300.02 f
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 f
+  core/U33/Y (NOR2X2M)                                    0.13     300.15 r
+  core/U21/Y (INVX2M)                                     0.07     300.22 f
+  core/U42/Y (OAI31X1M)                                   0.06     300.29 r
+  core/U41/Y (BUFX2M)                                     0.29     300.57 r
+  core/U29/Y (NOR2X2M)                                    0.17     300.74 f
+  core/U48/Y (AOI222X1M)                                  0.44     301.18 r
+  core/U47/Y (INVX2M)                                     0.06     301.24 f
+  core/shift_reg_2_/D (SDFFRX1M)                          0.00     301.24 f
+  data arrival time                                                301.24
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/shift_reg_2_/CK (SDFFRX1M)                         0.00     999.97 r
+  library setup time                                     -0.44     999.54
+  data required time                                               999.54
+  --------------------------------------------------------------------------
+  data required time                                               999.54
+  data arrival time                                               -301.24
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.30
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/shift_reg_1_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 f
+  DATA_VALID (in)                                         0.02     300.02 f
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 f
+  core/U33/Y (NOR2X2M)                                    0.13     300.15 r
+  core/U21/Y (INVX2M)                                     0.07     300.22 f
+  core/U42/Y (OAI31X1M)                                   0.06     300.29 r
+  core/U41/Y (BUFX2M)                                     0.29     300.57 r
+  core/U29/Y (NOR2X2M)                                    0.17     300.74 f
+  core/U46/Y (AOI222X1M)                                  0.44     301.18 r
+  core/U45/Y (INVX2M)                                     0.06     301.24 f
+  core/shift_reg_1_/D (SDFFRX1M)                          0.00     301.24 f
+  data arrival time                                                301.24
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/shift_reg_1_/CK (SDFFRX1M)                         0.00     999.97 r
+  library setup time                                     -0.44     999.54
+  data required time                                               999.54
+  --------------------------------------------------------------------------
+  data required time                                               999.54
+  data arrival time                                               -301.24
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.30
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/shift_reg_0_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 f
+  DATA_VALID (in)                                         0.02     300.02 f
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 f
+  core/U33/Y (NOR2X2M)                                    0.13     300.15 r
+  core/U21/Y (INVX2M)                                     0.07     300.22 f
+  core/U42/Y (OAI31X1M)                                   0.06     300.29 r
+  core/U41/Y (BUFX2M)                                     0.29     300.57 r
+  core/U29/Y (NOR2X2M)                                    0.17     300.74 f
+  core/U44/Y (AOI222X1M)                                  0.44     301.18 r
+  core/U43/Y (INVX2M)                                     0.06     301.24 f
+  core/shift_reg_0_/D (SDFFRX1M)                          0.00     301.24 f
+  data arrival time                                                301.24
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/shift_reg_0_/CK (SDFFRX1M)                         0.00     999.97 r
+  library setup time                                     -0.44     999.54
+  data required time                                               999.54
+  --------------------------------------------------------------------------
+  data required time                                               999.54
+  data arrival time                                               -301.24
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.30
+
+
+  Startpoint: core/TX_OUT_reg
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: TX_OUT (output port clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  core/TX_OUT_reg/CK (SDFFSQX2M)           0.00       0.00 r
+  core/TX_OUT_reg/Q (SDFFSQX2M)            0.90       0.90 r
+  core/TX_OUT (UART_TX_core_test_1)        0.00       0.90 r
+  U5/Y (BUFX2M)                            0.70       1.60 r
+  TX_OUT (out)                             0.00       1.60 r
+  data arrival time                                   1.60
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  output external delay                 -300.00     699.97
+  data required time                                699.97
+  -----------------------------------------------------------
+  data required time                                699.97
+  data arrival time                                  -1.60
+  -----------------------------------------------------------
+  slack (MET)                                       698.38
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/left_reg_0_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 f
+  DATA_VALID (in)                                         0.02     300.02 f
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 f
+  core/U33/Y (NOR2X2M)                                    0.13     300.15 r
+  core/U21/Y (INVX2M)                                     0.07     300.22 f
+  core/U42/Y (OAI31X1M)                                   0.06     300.29 r
+  core/U41/Y (BUFX2M)                                     0.29     300.57 r
+  core/U29/Y (NOR2X2M)                                    0.17     300.74 f
+  core/U20/Y (INVX2M)                                     0.15     300.89 r
+  core/U28/Y (OAI222X1M)                                  0.21     301.10 f
+  core/left_reg_0_/D (SDFFRX1M)                           0.00     301.10 f
+  data arrival time                                                301.10
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/left_reg_0_/CK (SDFFRX1M)                          0.00     999.97 r
+  library setup time                                     -0.46     999.51
+  data required time                                               999.51
+  --------------------------------------------------------------------------
+  data required time                                               999.51
+  data arrival time                                               -301.10
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.41
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/left_reg_3_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  DATA_VALID (in)                                         0.02     300.02 r
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 r
+  core/U33/Y (NOR2X2M)                                    0.05     300.07 f
+  core/U21/Y (INVX2M)                                     0.10     300.17 r
+  core/U42/Y (OAI31X1M)                                   0.09     300.26 f
+  core/U41/Y (BUFX2M)                                     0.23     300.48 f
+  core/U22/Y (INVX2M)                                     0.10     300.58 r
+  core/U18/Y (OAI21X2M)                                   0.08     300.66 f
+  core/U34/Y (AOI21X2M)                                   0.14     300.80 r
+  core/U77/Y (OAI2BB1X2M)                                 0.16     300.96 r
+  core/U76/Y (NAND2X2M)                                   0.05     301.01 f
+  core/left_reg_3_/D (SDFFRX1M)                           0.00     301.01 f
+  data arrival time                                                301.01
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/left_reg_3_/CK (SDFFRX1M)                          0.00     999.97 r
+  library setup time                                     -0.43     999.54
+  data required time                                               999.54
+  --------------------------------------------------------------------------
+  data required time                                               999.54
+  data arrival time                                               -301.01
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.53
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/left_reg_1_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  DATA_VALID (in)                                         0.02     300.02 r
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 r
+  core/U33/Y (NOR2X2M)                                    0.05     300.07 f
+  core/U21/Y (INVX2M)                                     0.10     300.17 r
+  core/U42/Y (OAI31X1M)                                   0.09     300.26 f
+  core/U41/Y (BUFX2M)                                     0.23     300.48 f
+  core/U29/Y (NOR2X2M)                                    0.36     300.84 r
+  core/U20/Y (INVX2M)                                     0.13     300.97 f
+  core/U39/Y (OAI21X2M)                                   0.15     301.12 r
+  core/left_reg_1_/D (SDFFRX1M)                           0.00     301.12 r
+  data arrival time                                                301.12
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/left_reg_1_/CK (SDFFRX1M)                          0.00     999.97 r
+  library setup time                                     -0.29     999.68
+  data required time                                               999.68
+  --------------------------------------------------------------------------
+  data required time                                               999.68
+  data arrival time                                               -301.12
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.56
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/left_reg_2_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  DATA_VALID (in)                                         0.02     300.02 r
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 r
+  core/U33/Y (NOR2X2M)                                    0.05     300.07 f
+  core/U21/Y (INVX2M)                                     0.10     300.17 r
+  core/U42/Y (OAI31X1M)                                   0.09     300.26 f
+  core/U41/Y (BUFX2M)                                     0.23     300.48 f
+  core/U22/Y (INVX2M)                                     0.10     300.58 r
+  core/U18/Y (OAI21X2M)                                   0.08     300.66 f
+  core/U34/Y (AOI21X2M)                                   0.14     300.80 r
+  core/U19/Y (OAI22X1M)                                   0.09     300.89 f
+  core/left_reg_2_/D (SDFFRX1M)                           0.00     300.89 f
+  data arrival time                                                300.89
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/left_reg_2_/CK (SDFFRX1M)                          0.00     999.97 r
+  library setup time                                     -0.44     999.53
+  data required time                                               999.53
+  --------------------------------------------------------------------------
+  data required time                                               999.53
+  data arrival time                                               -300.89
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.64
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/TX_OUT_reg
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  DATA_VALID (in)                                         0.02     300.02 r
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 r
+  core/U33/Y (NOR2X2M)                                    0.05     300.07 f
+  core/U21/Y (INVX2M)                                     0.10     300.17 r
+  core/U42/Y (OAI31X1M)                                   0.09     300.26 f
+  core/U41/Y (BUFX2M)                                     0.23     300.48 f
+  core/U75/Y (AO22X1M)                                    0.40     300.89 f
+  core/TX_OUT_reg/D (SDFFSQX2M)                           0.00     300.89 f
+  data arrival time                                                300.89
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/TX_OUT_reg/CK (SDFFSQX2M)                          0.00     999.97 r
+  library setup time                                     -0.44     999.53
+  data required time                                               999.53
+  --------------------------------------------------------------------------
+  data required time                                               999.53
+  data arrival time                                               -300.89
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.64
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/shift_reg_9_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 f
+  DATA_VALID (in)                                         0.02     300.02 f
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 f
+  core/U33/Y (NOR2X2M)                                    0.13     300.15 r
+  core/U21/Y (INVX2M)                                     0.07     300.22 f
+  core/U42/Y (OAI31X1M)                                   0.06     300.29 r
+  core/U41/Y (BUFX2M)                                     0.29     300.57 r
+  core/U25/Y (NAND2X2M)                                   0.08     300.65 f
+  core/shift_reg_9_/D (SDFFRX1M)                          0.00     300.65 f
+  data arrival time                                                300.65
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/shift_reg_9_/CK (SDFFRX1M)                         0.00     999.97 r
+  library setup time                                     -0.44     999.54
+  data required time                                               999.54
+  --------------------------------------------------------------------------
+  data required time                                               999.54
+  data arrival time                                               -300.65
+  --------------------------------------------------------------------------
+  slack (MET)                                                      698.89
+
+
+  Startpoint: core/Busy_reg
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: Busy (output port clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  core/Busy_reg/CK (SDFFRX2M)              0.00       0.00 r
+  core/Busy_reg/Q (SDFFRX2M)               0.94       0.94 r
+  core/Busy (UART_TX_core_test_1)          0.00       0.94 r
+  Busy (out)                               0.00       0.94 r
+  data arrival time                                   0.94
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  output external delay                 -300.00     699.97
+  data required time                                699.97
+  -----------------------------------------------------------
+  data required time                                699.97
+  data arrival time                                  -0.94
+  -----------------------------------------------------------
+  slack (MET)                                       699.04
+
+
+  Startpoint: core/TX_OUT_reg
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: SO (output port clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  core/TX_OUT_reg/CK (SDFFSQX2M)           0.00       0.00 r
+  core/TX_OUT_reg/Q (SDFFSQX2M)            0.90       0.90 r
+  core/TX_OUT (UART_TX_core_test_1)        0.00       0.90 r
+  SO (out)                                 0.00       0.90 r
+  data arrival time                                   0.90
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  output external delay                 -300.00     699.97
+  data required time                                699.97
+  -----------------------------------------------------------
+  data required time                                699.97
+  data arrival time                                  -0.90
+  -----------------------------------------------------------
+  slack (MET)                                       699.07
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: core/Busy_reg
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 f
+  DATA_VALID (in)                                         0.02     300.02 f
+  core/DATA_VALID (UART_TX_core_test_1)                   0.00     300.02 f
+  core/U33/Y (NOR2X2M)                                    0.13     300.15 r
+  core/U24/Y (NOR2X2M)                                    0.07     300.22 f
+  core/U23/Y (XNOR2X2M)                                   0.16     300.37 f
+  core/Busy_reg/D (SDFFRX2M)                              0.00     300.37 f
+  data arrival time                                                300.37
+
+  clock CLK (rise edge)                                1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  core/Busy_reg/CK (SDFFRX2M)                             0.00     999.97 r
+  library setup time                                     -0.47     999.51
+  data required time                                               999.51
+  --------------------------------------------------------------------------
+  data required time                                               999.51
+  data arrival time                                               -300.37
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.13
+
+
+1

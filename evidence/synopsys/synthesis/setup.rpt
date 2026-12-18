@@ -1,0 +1,602 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 100
+Design : UART_TX
+Version: O-2018.06-SP1
+Date   : Fri Dec 18 08:29:34 2026
+****************************************
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c   Library: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+Wire Load Model Mode: top
+
+  Startpoint: P_DATA[2] (input port clocked by CLK)
+  Endpoint: shift_reg_8_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  P_DATA[2] (in)                           0.03     300.03 r
+  U38/Y (CLKXOR2X2M)                       0.30     300.33 f
+  U37/Y (XOR3XLM)                          0.26     300.58 f
+  U36/Y (XOR3XLM)                          0.49     301.07 f
+  U33/Y (AOI2B1X1M)                        0.22     301.29 f
+  U32/Y (AOI221XLM)                        0.26     301.55 r
+  U31/Y (CLKINVX1M)                        0.09     301.64 f
+  shift_reg_8_/D (DFFRQX2M)                0.00     301.64 f
+  data arrival time                                 301.64
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  shift_reg_8_/CK (DFFRQX2M)               0.00     999.97 r
+  library setup time                      -0.17     999.81
+  data required time                                999.81
+  -----------------------------------------------------------
+  data required time                                999.81
+  data arrival time                                -301.64
+  -----------------------------------------------------------
+  slack (MET)                                       698.17
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: left_reg_0_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U42/Y (CLKINVX1M)                        0.13     300.19 r
+  U52/Y (OAI31X1M)                         0.32     300.51 f
+  U53/Y (NOR2X2M)                          0.40     300.92 r
+  U34/Y (CLKINVX1M)                        0.19     301.11 f
+  U6/Y (OAI222X1M)                         0.17     301.27 r
+  left_reg_0_/D (DFFRQX2M)                 0.00     301.27 r
+  data arrival time                                 301.27
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  left_reg_0_/CK (DFFRQX2M)                0.00     999.97 r
+  library setup time                      -0.35     999.63
+  data required time                                999.63
+  -----------------------------------------------------------
+  data required time                                999.63
+  data arrival time                                -301.27
+  -----------------------------------------------------------
+  slack (MET)                                       698.35
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: left_reg_3_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U42/Y (CLKINVX1M)                        0.13     300.19 r
+  U52/Y (OAI31X1M)                         0.32     300.51 f
+  U10/Y (AO21XLM)                          0.42     300.93 f
+  U9/Y (AOI21X1M)                          0.16     301.09 r
+  U8/Y (OAI2BB1X1M)                        0.17     301.26 r
+  U7/Y (CLKNAND2X2M)                       0.07     301.33 f
+  left_reg_3_/D (DFFRQX2M)                 0.00     301.33 f
+  data arrival time                                 301.33
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  left_reg_3_/CK (DFFRQX2M)                0.00     999.97 r
+  library setup time                      -0.16     999.81
+  data required time                                999.81
+  -----------------------------------------------------------
+  data required time                                999.81
+  data arrival time                                -301.33
+  -----------------------------------------------------------
+  slack (MET)                                       698.48
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: shift_reg_0_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U42/Y (CLKINVX1M)                        0.13     300.19 r
+  U52/Y (OAI31X1M)                         0.32     300.51 f
+  U53/Y (NOR2X2M)                          0.40     300.92 r
+  U15/Y (AOI222X1M)                        0.15     301.07 f
+  U14/Y (CLKINVX1M)                        0.12     301.18 r
+  shift_reg_0_/D (DFFRQX2M)                0.00     301.18 r
+  data arrival time                                 301.18
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  shift_reg_0_/CK (DFFRQX2M)               0.00     999.97 r
+  library setup time                      -0.31     999.67
+  data required time                                999.67
+  -----------------------------------------------------------
+  data required time                                999.67
+  data arrival time                                -301.18
+  -----------------------------------------------------------
+  slack (MET)                                       698.49
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: shift_reg_7_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U42/Y (CLKINVX1M)                        0.13     300.19 r
+  U52/Y (OAI31X1M)                         0.32     300.51 f
+  U53/Y (NOR2X2M)                          0.40     300.92 r
+  U29/Y (AOI222X1M)                        0.15     301.07 f
+  U28/Y (CLKINVX1M)                        0.12     301.18 r
+  shift_reg_7_/D (DFFRQX2M)                0.00     301.18 r
+  data arrival time                                 301.18
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  shift_reg_7_/CK (DFFRQX2M)               0.00     999.97 r
+  library setup time                      -0.31     999.67
+  data required time                                999.67
+  -----------------------------------------------------------
+  data required time                                999.67
+  data arrival time                                -301.18
+  -----------------------------------------------------------
+  slack (MET)                                       698.49
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: shift_reg_6_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U42/Y (CLKINVX1M)                        0.13     300.19 r
+  U52/Y (OAI31X1M)                         0.32     300.51 f
+  U53/Y (NOR2X2M)                          0.40     300.92 r
+  U27/Y (AOI222X1M)                        0.15     301.07 f
+  U26/Y (CLKINVX1M)                        0.12     301.18 r
+  shift_reg_6_/D (DFFRQX2M)                0.00     301.18 r
+  data arrival time                                 301.18
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  shift_reg_6_/CK (DFFRQX2M)               0.00     999.97 r
+  library setup time                      -0.31     999.67
+  data required time                                999.67
+  -----------------------------------------------------------
+  data required time                                999.67
+  data arrival time                                -301.18
+  -----------------------------------------------------------
+  slack (MET)                                       698.49
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: shift_reg_5_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U42/Y (CLKINVX1M)                        0.13     300.19 r
+  U52/Y (OAI31X1M)                         0.32     300.51 f
+  U53/Y (NOR2X2M)                          0.40     300.92 r
+  U25/Y (AOI222X1M)                        0.15     301.07 f
+  U24/Y (CLKINVX1M)                        0.12     301.18 r
+  shift_reg_5_/D (DFFRQX2M)                0.00     301.18 r
+  data arrival time                                 301.18
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  shift_reg_5_/CK (DFFRQX2M)               0.00     999.97 r
+  library setup time                      -0.31     999.67
+  data required time                                999.67
+  -----------------------------------------------------------
+  data required time                                999.67
+  data arrival time                                -301.18
+  -----------------------------------------------------------
+  slack (MET)                                       698.49
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: shift_reg_4_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U42/Y (CLKINVX1M)                        0.13     300.19 r
+  U52/Y (OAI31X1M)                         0.32     300.51 f
+  U53/Y (NOR2X2M)                          0.40     300.92 r
+  U23/Y (AOI222X1M)                        0.15     301.07 f
+  U22/Y (CLKINVX1M)                        0.12     301.18 r
+  shift_reg_4_/D (DFFRQX2M)                0.00     301.18 r
+  data arrival time                                 301.18
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  shift_reg_4_/CK (DFFRQX2M)               0.00     999.97 r
+  library setup time                      -0.31     999.67
+  data required time                                999.67
+  -----------------------------------------------------------
+  data required time                                999.67
+  data arrival time                                -301.18
+  -----------------------------------------------------------
+  slack (MET)                                       698.49
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: shift_reg_3_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U42/Y (CLKINVX1M)                        0.13     300.19 r
+  U52/Y (OAI31X1M)                         0.32     300.51 f
+  U53/Y (NOR2X2M)                          0.40     300.92 r
+  U21/Y (AOI222X1M)                        0.15     301.07 f
+  U20/Y (CLKINVX1M)                        0.12     301.18 r
+  shift_reg_3_/D (DFFRQX2M)                0.00     301.18 r
+  data arrival time                                 301.18
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  shift_reg_3_/CK (DFFRQX2M)               0.00     999.97 r
+  library setup time                      -0.31     999.67
+  data required time                                999.67
+  -----------------------------------------------------------
+  data required time                                999.67
+  data arrival time                                -301.18
+  -----------------------------------------------------------
+  slack (MET)                                       698.49
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: shift_reg_2_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U42/Y (CLKINVX1M)                        0.13     300.19 r
+  U52/Y (OAI31X1M)                         0.32     300.51 f
+  U53/Y (NOR2X2M)                          0.40     300.92 r
+  U19/Y (AOI222X1M)                        0.15     301.07 f
+  U18/Y (CLKINVX1M)                        0.12     301.18 r
+  shift_reg_2_/D (DFFRQX2M)                0.00     301.18 r
+  data arrival time                                 301.18
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  shift_reg_2_/CK (DFFRQX2M)               0.00     999.97 r
+  library setup time                      -0.31     999.67
+  data required time                                999.67
+  -----------------------------------------------------------
+  data required time                                999.67
+  data arrival time                                -301.18
+  -----------------------------------------------------------
+  slack (MET)                                       698.49
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: shift_reg_1_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U42/Y (CLKINVX1M)                        0.13     300.19 r
+  U52/Y (OAI31X1M)                         0.32     300.51 f
+  U53/Y (NOR2X2M)                          0.40     300.92 r
+  U17/Y (AOI222X1M)                        0.15     301.07 f
+  U16/Y (CLKINVX1M)                        0.12     301.18 r
+  shift_reg_1_/D (DFFRQX2M)                0.00     301.18 r
+  data arrival time                                 301.18
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  shift_reg_1_/CK (DFFRQX2M)               0.00     999.97 r
+  library setup time                      -0.31     999.67
+  data required time                                999.67
+  -----------------------------------------------------------
+  data required time                                999.67
+  data arrival time                                -301.18
+  -----------------------------------------------------------
+  slack (MET)                                       698.49
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: left_reg_1_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U42/Y (CLKINVX1M)                        0.13     300.19 r
+  U52/Y (OAI31X1M)                         0.32     300.51 f
+  U53/Y (NOR2X2M)                          0.40     300.92 r
+  U4/Y (OAI2BB1X1M)                        0.18     301.09 r
+  left_reg_1_/D (DFFRQX2M)                 0.00     301.09 r
+  data arrival time                                 301.09
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  left_reg_1_/CK (DFFRQX2M)                0.00     999.97 r
+  library setup time                      -0.30     999.67
+  data required time                                999.67
+  -----------------------------------------------------------
+  data required time                                999.67
+  data arrival time                                -301.09
+  -----------------------------------------------------------
+  slack (MET)                                       698.58
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: left_reg_2_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U42/Y (CLKINVX1M)                        0.13     300.19 r
+  U52/Y (OAI31X1M)                         0.32     300.51 f
+  U10/Y (AO21XLM)                          0.42     300.93 f
+  U9/Y (AOI21X1M)                          0.16     301.09 r
+  U3/Y (OAI22X1M)                          0.10     301.18 f
+  left_reg_2_/D (DFFRQX2M)                 0.00     301.18 f
+  data arrival time                                 301.18
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  left_reg_2_/CK (DFFRQX2M)                0.00     999.97 r
+  library setup time                      -0.17     999.81
+  data required time                                999.81
+  -----------------------------------------------------------
+  data required time                                999.81
+  data arrival time                                -301.18
+  -----------------------------------------------------------
+  slack (MET)                                       698.63
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: TX_OUT_reg (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U42/Y (CLKINVX1M)                        0.13     300.19 r
+  U52/Y (OAI31X1M)                         0.32     300.51 f
+  U30/Y (AO22X1M)                          0.50     301.01 f
+  TX_OUT_reg/D (DFFSQX2M)                  0.00     301.01 f
+  data arrival time                                 301.01
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  TX_OUT_reg/CK (DFFSQX2M)                 0.00     999.97 r
+  library setup time                      -0.26     999.71
+  data required time                                999.71
+  -----------------------------------------------------------
+  data required time                                999.71
+  data arrival time                                -301.01
+  -----------------------------------------------------------
+  slack (MET)                                       698.71
+
+
+  Startpoint: Busy_reg (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: Busy (output port clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  Busy_reg/CK (DFFRX2M)                    0.00       0.00 r
+  Busy_reg/Q (DFFRX2M)                     1.03       1.03 r
+  Busy (out)                               0.00       1.03 r
+  data arrival time                                   1.03
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  output external delay                 -300.00     699.97
+  data required time                                699.97
+  -----------------------------------------------------------
+  data required time                                699.97
+  data arrival time                                  -1.03
+  -----------------------------------------------------------
+  slack (MET)                                       698.95
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: shift_reg_9_
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U42/Y (CLKINVX1M)                        0.13     300.19 r
+  U52/Y (OAI31X1M)                         0.32     300.51 f
+  U13/Y (NAND2BX1M)                        0.15     300.66 r
+  shift_reg_9_/D (DFFRQX2M)                0.00     300.66 r
+  data arrival time                                 300.66
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  shift_reg_9_/CK (DFFRQX2M)               0.00     999.97 r
+  library setup time                      -0.31     999.66
+  data required time                                999.66
+  -----------------------------------------------------------
+  data required time                                999.66
+  data arrival time                                -300.66
+  -----------------------------------------------------------
+  slack (MET)                                       699.01
+
+
+  Startpoint: TX_OUT_reg (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: TX_OUT (output port clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  TX_OUT_reg/CK (DFFSQX2M)                 0.00       0.00 r
+  TX_OUT_reg/Q (DFFSQX2M)                  0.89       0.89 r
+  TX_OUT (out)                             0.00       0.89 r
+  data arrival time                                   0.89
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  output external delay                 -300.00     699.97
+  data required time                                699.97
+  -----------------------------------------------------------
+  data required time                                699.97
+  data arrival time                                  -0.89
+  -----------------------------------------------------------
+  slack (MET)                                       699.08
+
+
+  Startpoint: DATA_VALID (input port clocked by CLK)
+  Endpoint: Busy_reg (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock CLK (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  DATA_VALID (in)                          0.01     300.01 r
+  U43/Y (NOR2X1M)                          0.05     300.07 f
+  U12/Y (NOR2X1M)                          0.14     300.21 r
+  U11/Y (XNOR2X1M)                         0.19     300.39 r
+  Busy_reg/D (DFFRX2M)                     0.00     300.39 r
+  data arrival time                                 300.39
+
+  clock CLK (rise edge)                 1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  Busy_reg/CK (DFFRX2M)                    0.00     999.97 r
+  library setup time                      -0.26     999.72
+  data required time                                999.72
+  -----------------------------------------------------------
+  data required time                                999.72
+  data arrival time                                -300.39
+  -----------------------------------------------------------
+  slack (MET)                                       699.32
+
+
+1
